@@ -69,7 +69,6 @@
         name: name
       }
     )
-    
     ;; Update user's split list
     (map-set user-splits 
       { user: tx-sender }
