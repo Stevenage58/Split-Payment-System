@@ -212,7 +212,6 @@
     false
   )
 )
-
 ;; Get split total received
 (define-read-only (get-split-total (split-id uint))
   (match (map-get? payment-splits { split-id: split-id })
