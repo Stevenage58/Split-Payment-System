@@ -81,7 +81,6 @@
     (ok split-id)
   )
 )
-
 ;; Calculate individual share
 (define-private (calculate-share (percentage uint) (total uint))
   (/ (* total percentage) u100)
