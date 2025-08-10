@@ -154,7 +154,6 @@
 (define-private (create-recipient-data (recipient principal) (percentage uint))
   { recipient: recipient, percentage: percentage }
 )
-
 ;; Deactivate a split (only creator can do this)
 (define-public (deactivate-split (split-id uint))
   (let (
