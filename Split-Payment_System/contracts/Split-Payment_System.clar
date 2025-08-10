@@ -190,7 +190,6 @@
 )
 
 ;; Read-only functions
-
 ;; Get split details
 (define-read-only (get-split (split-id uint))
   (map-get? payment-splits { split-id: split-id })
