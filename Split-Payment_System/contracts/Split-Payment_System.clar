@@ -171,7 +171,6 @@
     (ok true)
   )
 )
-
 ;; Reactivate a split (only creator can do this)
 (define-public (reactivate-split (split-id uint))
   (let (
