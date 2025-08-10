@@ -125,7 +125,6 @@
     (ok true)
   )
 )
-
 ;; Helper function for fold operation to distribute payments
 (define-private (distribute-single-payment 
   (recipient-data { recipient: principal, percentage: uint })
