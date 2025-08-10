@@ -142,7 +142,6 @@
     acc
   )
 )
-
 ;; Helper function to zip two lists together
 (define-private (zip 
   (recipients (list 10 principal))
